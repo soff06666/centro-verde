@@ -1,0 +1,310 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centro Verde | Contacto</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <!-- ENCABEZADO -->
+<header>
+
+    <a href="index.html" class="logo">
+        <img src="imagenes/logo horizontal.png" alt="Logo de Centro Verde">
+    </a>
+
+    <button class="boton-menu" id="botonMenu" aria-label="Abrir menú">☰</button>
+
+    <nav class="topnav" id="menuNavegacion">
+        <a href="index.html">Inicio</a>
+        <a href="novedades.html">Novedades</a>
+        <a href="nuestros productos.html">Nuestros productos</a>
+        <a href="sobre nosotros.html">Sobre nosotros</a>
+        <a href="contacto.html" class="activo">Contacto</a>
+    </nav>
+
+</header>
+
+<main>
+
+<!-- CONTENIDO PRINCIPAL DE LA PÁGINA -->
+
+<!-- 2. MEDIOS DE CONTACTO -->
+<section class="medios-contacto">
+
+    <div class="titulo-medios-contacto">
+        <h2>Comunicate con nosotros</h2>
+        <p>Elegí el medio que te resulte más cómodo para contactarnos.</p>
+    </div>
+
+    <div class="contenedor-medios-contacto">
+
+        <div class="medio-contacto">
+            <img src="imagenes/whatsapp.png" alt="WhatsApp" class="icono-contacto">
+            <h3>WhatsApp</h3>
+            <p>Escribinos para consultar por productos, disponibilidad y asesoramiento.</p>
+            <a href="https://wa.me/59899999999" target="_blank" class="enlace-contacto">Escribinos</a>
+        </div>
+
+        <div class="medio-contacto">
+            <img src="imagenes/instagram.png" alt="Instagram" class="icono-contacto">
+            <h3>Redes sociales</h3>
+            <p>Conocé nuestros productos, actividades y novedades.</p>
+            <a href="https://www.instagram.com/" target="_blank" class="enlace-contacto">Seguinos</a>
+        </div>
+
+        <div class="medio-contacto">
+            <img src="imagenes/ubicacion.png" alt="Ubicación" class="icono-contacto">
+            <h3>Ubicación</h3>
+            <p>Encontranos en Carmelo, Colonia, Uruguay.</p>
+            <a href="https://www.google.com/maps/search/?api=1&query=Carmelo+Colonia+Uruguay" target="_blank" class="enlace-contacto">Cómo llegar</a>
+        </div>
+
+    </div>
+
+</section>
+
+
+     <!-- 3. HORARIOS DE ATENCIÓN -->
+<section class="seccion-horarios">
+
+    <div class="tarjeta-horarios">
+
+        <span class="detalle-horarios">CENTRO VERDE - VIVERO</span>
+
+        <h2>NUESTROS HORARIOS DE ATENCIÓN</h2>
+
+        <div class="horario">
+            <h3>Lunes a viernes</h3>
+            <p>09:00 a 18:00 hs</p>
+        </div>
+
+        <div class="horario">
+            <h3>Sábados</h3>
+            <p>08:00 a 12:00 hs</p>
+        </div>
+
+        <p class="texto-horarios">Te esperamos.</p>
+
+    </div>
+
+</section>
+
+<!-- 4. FORMULARIO DE CONSULTAS -->
+<section class="seccion-formulario">
+
+    <div class="encabezado-formulario">
+        <span class="detalle-formulario">CENTRO VERDE - CONTACTO</span>
+        <h2>Hablemos de lo que necesitás.</h2>
+        <p>
+            Completá tus datos y contanos cuál es tu consulta.
+            Estamos para brindarte información y asesoramiento.
+        </p>
+    </div>
+
+    <form id="formulario-contacto">
+
+        <div class="subtitulo-formulario">
+            <span>01</span>
+            <h3>Tus datos</h3>
+        </div>
+
+        <div class="campos-formulario">
+
+            <div class="campo-formulario">
+                <label for="nombre">Nombre *</label>
+                <input type="text" id="nombre" name="nombre"
+                    placeholder="Escribí tu nombre" required>
+            </div>
+
+            <div class="campo-formulario">
+                <label for="apellido">Apellido *</label>
+                <input type="text" id="apellido" name="apellido"
+                    placeholder="Escribí tu apellido" required>
+            </div>
+
+            <div class="campo-formulario">
+                <label for="email">Correo electrónico *</label>
+                <input type="email" id="email" name="email"
+                    placeholder="nombre@correo.com" required>
+            </div>
+
+            <div class="campo-formulario">
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" name="telefono"
+                    placeholder="Tu número de teléfono">
+            </div>
+
+        </div>
+
+        <div class="subtitulo-formulario subtitulo-consulta">
+            <span>02</span>
+            <h3>Tu consulta</h3>
+        </div>
+
+        <div class="campos-formulario">
+
+            <div class="campo-formulario campo-completo">
+                <label for="asunto">¿Sobre qué querés consultar? *</label>
+                <select id="asunto" name="asunto" required>
+                    <option value="">Seleccioná el motivo de tu consulta</option>
+                    <option value="Productos">Productos</option>
+                    <option value="Disponibilidad">Disponibilidad de productos</option>
+                    <option value="Asesoramiento">Asesoramiento técnico</option>
+                    <option value="Vivero">Vivero y plantas</option>
+                    <option value="Otro">Otro motivo</option>
+                </select>
+            </div>
+
+            <div class="campo-formulario campo-completo">
+                <label for="mensaje">Mensaje *</label>
+                <textarea id="mensaje" name="mensaje" rows="5"
+                    maxlength="500" placeholder="Escribí tu consulta..."
+                    required></textarea>
+                <small id="contador-mensaje">0 / 500 caracteres</small>
+            </div>
+
+        </div>
+
+        <div class="pie-formulario">
+            <p>Los campos marcados con * son obligatorios.</p>
+            <button type="submit" class="boton-enviar">
+                Enviar consulta
+            </button>
+        </div>
+
+        <p id="mensaje-formulario"></p>
+
+    </form>
+
+</section>
+      
+<!-- 5. ASESORAMIENTO -->
+<section class="seccion-asesoramiento">
+
+    <div class="contenido-asesoramiento">
+        <span>CENTRO VERDE</span>
+        <h2>Estamos para asesorarte.</h2>
+        <p>
+            Cada proyecto necesita cuidados diferentes.
+            En Centro Verde te acompañamos con asesoramiento
+            y soluciones para que puedas llevar adelante tus ideas.
+        </p>
+    </div>
+
+</section>
+       
+<!-- 6. MAPA DE UBICACIÓN -->
+<section class="seccion-mapa">
+
+    <div class="encabezado-mapa">
+        <span>CÓMO LLEGAR</span>
+        <h2>Encontranos en Carmelo.</h2>
+        <p>Te esperamos en Centro Verde para conocer nuestros productos y recibir asesoramiento.</p>
+    </div>
+
+    <div class="contenedor-mapa">
+       <iframe
+    src="https://www.google.com/maps?q=19+de+Abril+850,+Carmelo,+Uruguay&output=embed"
+    allowfullscreen=""
+    loading="lazy">
+</iframe>
+    </div>
+
+</section>
+      
+<!-- 7. PREGUNTAS FRECUENTES -->
+<section class="seccion-preguntas">
+
+    <div class="encabezado-preguntas">
+        <span>CENTRO VERDE - TE AYUDA</span>
+        <h2>Preguntas frecuentes</h2>
+        <p>Encontrá respuestas a las consultas más habituales.</p>
+    </div>
+
+    <div class="contenedor-preguntas">
+
+        <button class="accordion">
+            ¿Puedo consultar por la disponibilidad de un producto?
+        </button>
+        <div class="panel">
+            <p>Sí, podés comunicarte con nosotros para consultar por los productos disponibles.</p>
+        </div>
+
+        <button class="accordion">
+            ¿Ofrecen asesoramiento técnico?
+        </button>
+        <div class="panel">
+            <p>Sí, brindamos asesoramiento para ayudarte a elegir los productos adecuados según tus necesidades.</p>
+        </div>
+
+        <button class="accordion">
+            ¿Puedo recibir recomendaciones para cuidar mis plantas?
+        </button>
+        <div class="panel">
+            <p>Por supuesto. Te orientamos sobre el cuidado de tus plantas, huertas y jardines.</p>
+        </div>
+
+        <button class="accordion">
+            ¿Cómo puedo conocer las novedades y actividades?
+        </button>
+        <div class="panel">
+            <p>Podés seguir nuestras redes sociales y visitar la sección de novedades de nuestra página.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PIE DE PÁGINA -->
+    <footer>
+
+        <div class="contenido-footer">
+
+            <!-- LOGO -->
+            <div class="footer-marca">
+                <img src="imagenes/logo horizontal footer.png" alt="Logo de Centro Verde">
+                <p>Cultivando vida, cuidando cada detalle.</p>
+            </div>
+
+            <!-- NAVEGACIÓN -->
+            <div class="footer-columna">
+                <h3>Explora</h3>
+                    <a href="index.html">Inicio</a>
+                   <a href="novedades.html">Novedades</a>
+                   <a href="nuestros productos.html">Nuestros Productos</a>
+                   <a href="sobre nosotros.html">Sobre nosotros</a>
+                   <a href="contacto.html">Contacto</a>
+            </div>
+
+            <!-- CONTACTO -->
+           <div class="footer-columna">
+            <h3>Contacto</h3>
+            <p>Carmelo, Uruguay</p>
+            <p>WhatsApp</p>
+            <a href="contacto.html">Realizá tu consulta</a>
+        </div>
+
+            <!-- REDES SOCIALES -->
+            <div class="footer-columna">
+                <h3>Redes sociales</h3>
+                <p>Instagram</p>
+                <p>Facebook</p>
+            </div>
+
+        </div>
+
+        <div class="footer-inferior">
+            <p>© 2026 Centro Verde. Todos los derechos reservados.</p>
+        </div>
+
+    </footer>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
